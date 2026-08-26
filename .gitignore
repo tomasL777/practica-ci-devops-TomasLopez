@@ -1,0 +1,16 @@
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+venv/
+env/
+.Python
+
+# Reportes de pruebas y cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
